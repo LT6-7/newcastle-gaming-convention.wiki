@@ -1,1 +1,2 @@
-Welcome to the newcastle-gaming-convention wiki!
+this specific page cannot be removed.
+the rest is elsewhere
