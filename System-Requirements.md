@@ -1,8 +1,8 @@
 # Software Required
-N/A
+Figma, Trello, GitHub, VSCode
 
 # Hardware Required
-N/A
+PC
 
 # Browser or Platform required
-N/A
+Any
