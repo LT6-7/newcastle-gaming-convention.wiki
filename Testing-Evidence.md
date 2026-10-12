@@ -1,11 +1,10 @@
 # Test Plans
-content
-
+None as a result of lack of time
 # Results
-content
+None as a result of lack of time
 
 # Screenshots
-content
+None as a result of lack of time
 
 # Bug Fixes
-content
+None as a result of lack of time
