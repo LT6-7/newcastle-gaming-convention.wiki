@@ -1,8 +1,8 @@
 # Software Required
-content
+N/A
 
 # Hardware Required
-content
+N/A
 
 # Browser or Platform required
-content
+N/A
